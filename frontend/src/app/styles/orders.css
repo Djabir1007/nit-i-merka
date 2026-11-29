@@ -1,0 +1,140 @@
+.orders-page {
+  display: grid;
+  gap: 24px;
+  padding: 40px;
+}
+
+.orders-page h1 {
+  margin: 0;
+  font-size: clamp(32px, 6vw, 42px);
+  line-height: 1.2;
+}
+
+.orders-nav,
+.orders-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+}
+
+.orders-nav {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.orders-nav a,
+.order-cancel {
+  color: inherit;
+  text-decoration: none;
+}
+
+.orders-nav a[aria-current="page"] {
+  padding: 11px;
+  border-radius: 8px;
+  background: #e7f4ef;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.orders-nav a:hover,
+.order-cancel:hover {
+  text-decoration: underline;
+}
+
+.orders-button {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.orders-button:disabled,
+.orders-filter:disabled {
+  cursor: default;
+}
+
+.orders-button:disabled:hover {
+  background: var(--accent);
+}
+
+.orders-toolbar .orders-toolbar__search {
+  width: min(100%, 255px);
+}
+
+.orders-filter {
+  min-height: 40px;
+  padding: 9px 11px;
+  border: 0;
+  border-radius: 8px;
+  background: #e7f4ef;
+  color: var(--accent);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.orders-table-scroll {
+  width: min(100%, 906px);
+  overflow-x: auto;
+}
+
+.orders-table {
+  width: 100%;
+  min-width: 610px;
+  border-collapse: collapse;
+  background: var(--surface);
+  font-size: 15px;
+  text-align: left;
+}
+
+.orders-table th,
+.orders-table td {
+  padding: 15px;
+}
+
+.orders-table thead,
+.orders-table tbody tr:nth-child(even) {
+  background: #f0f4f7;
+}
+
+.orders-table thead th {
+  color: var(--muted);
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.orders-table thead th:nth-child(1) { width: 13%; }
+.orders-table thead th:nth-child(2) { width: 24%; }
+.orders-table thead th:nth-child(3) { width: 28%; }
+.orders-table thead th:nth-child(4) { width: 15%; }
+
+.orders-status--progress { color: #845112; }
+.orders-status--accepted { color: #365d8a; }
+.orders-status--ready { color: #176e57; }
+
+.order-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 16px;
+  width: min(100%, 826px);
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.order-fields .text-field__input {
+  font: inherit;
+  font-size: 15px;
+}
+
+@media (max-width: 560px) {
+  .orders-page {
+    padding: 28px 16px;
+  }
+
+  .order-fields {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+}
