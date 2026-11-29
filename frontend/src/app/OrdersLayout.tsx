@@ -10,9 +10,9 @@ export const OrdersLayout = () => (
         <NavLink to="/orders" end>
           Журнал заказов
         </NavLink>
-        <span>Услуги</span>
-        <span>Статистика</span>
-        <span>Об авторе</span>
+        <NavLink to="/services">Услуги</NavLink>
+        <NavLink to="/statistics">Статистика</NavLink>
+        <NavLink to="/about">Об авторе</NavLink>
       </nav>
       <Outlet />
     </main>
