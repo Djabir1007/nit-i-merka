@@ -10,7 +10,7 @@ export const MasterLayout = () => (
         <NavLink to="/master/orders" end>
           Мои заказы
         </NavLink>
-        <span>Об авторе</span>
+        <NavLink to="/master/about">Об авторе</NavLink>
       </nav>
 
       <Outlet />
