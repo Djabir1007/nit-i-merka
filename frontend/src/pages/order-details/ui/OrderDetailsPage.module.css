@@ -1,0 +1,86 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  min-height: 44px;
+  padding: 12px 13px;
+  color: white;
+  background: var(--accent);
+  border: 0;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--accent-hover);
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+}
+
+.button:disabled {
+  cursor: default;
+}
+
+.button:disabled:hover {
+  background: var(--accent);
+}
+
+.status {
+  min-height: 40px;
+  padding: 9px 11px;
+  border: 0;
+  border-radius: 8px;
+  background: #e7f4ef;
+  color: var(--accent);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+}
+
+.card {
+  display: grid;
+  gap: 18px;
+  width: fit-content;
+  max-width: 100%;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.card h2,
+.card p,
+.card dl,
+.card dd {
+  margin: 0;
+}
+
+.card h2 {
+  font-size: 28px;
+}
+
+.card dl {
+  display: grid;
+  gap: 18px;
+}
+
+.card dl div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+}
+
+@media (max-width: 560px) {
+  .card {
+    padding: 20px;
+  }
+}

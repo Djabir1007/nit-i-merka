@@ -1,0 +1,45 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: inherit;
+  font-size: 22px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand img {
+  display: block;
+  flex: none;
+}
+
+.description {
+  color: #586b75;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.section {
+  color: #3e5560;
+}
+
+@media (max-width: 560px) {
+  .header {
+    padding: 16px;
+  }
+
+  .description,
+  .section {
+    display: none;
+  }
+}
